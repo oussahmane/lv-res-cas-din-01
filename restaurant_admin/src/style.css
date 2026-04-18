@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #f97316; /* orange-500 */
+  --color-secondary: #0ea5e9; /* sky-500 */
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 font-sans;
+}
